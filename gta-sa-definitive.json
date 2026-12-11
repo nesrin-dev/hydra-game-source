@@ -1,0 +1,13 @@
+{
+  "name": "My GTA Collection",
+  "downloads": [
+    {
+      "title": "Grand Theft Auto: San Andreas - The Definitive Edition",
+      "fileSize": "TBD",
+      "uris": [
+        "YOUR_OWN_BACKUP_DOWNLOAD_URI"
+      ],
+      "uploadDate": "2026-12-11T00:00:00.000Z"
+    }
+  ]
+}
